@@ -15,7 +15,7 @@
 - [ ] Your team co-owns the code. Every member of the team can:
   - [ ] explain _why_ any part of the application exists (what user need it solves).
   - [ ] explain _how_ any aspect of the application works.
-- [ ] Every member of the team has made commits.
+- [x] Every member of the team has made commits.
 - [ ] Every completed ticket has a closed (or merged) Pull Request.
 
 ### Quality of work
@@ -24,7 +24,7 @@
   - [ ] a description of the problem it solves, with reference to the user.
 - [ ] The Linter passes on all commits.
 - [ ] All commits have a low complexity score.
-- [ ] All pull requests are peer reviewed. 
+- [x] All pull requests are peer reviewed. 
 
 ### Documentation
 - [ ] There is up-to-date documentation: 
@@ -34,5 +34,5 @@
 - [ ] keep a record of your learning process. (GitHub Wiki)
 
 ## Additional Criteria
-- [ ] Merging any branch into `master` automatically deploys after passing automated tests.
-- [ ] `master` is deployed into production.
+- [x] Merging any branch into `master` automatically deploys after passing automated tests.
+- [x] `master` is deployed into production.
