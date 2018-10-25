@@ -23,3 +23,8 @@ Topics to discuss further:
 * It ensured we clear on how we maintained code quality
 * How we unblocked ourselves
 
+
+We can add an example of a picture of a good standup/retro
+Example of a diagram
+Screenshot of our question list
+
