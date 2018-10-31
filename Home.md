@@ -19,19 +19,19 @@
 - [ ] Every completed ticket has a closed (or merged) Pull Request.
 
 ### Quality of work
-- [ ] Commit messages are clear and composed of:
-  - [ ] a single line describing the changes made.
-  - [ ] a description of the problem it solves, with reference to the user.
+- [x] Commit messages are clear and composed of:
+  - [x] a single line describing the changes made.
+  - [x] a description of the problem it solves, with reference to the user.
 - [ ] The Linter passes on all commits.
 - [ ] All commits have a low complexity score.
 - [x] All pull requests are peer reviewed. 
 
 ### Documentation
-- [ ] There is up-to-date documentation: 
-  - [ ] a project description.
-  - [ ] how to install and run it.
-  - [ ] how to run tests.
-- [ ] keep a record of your learning process. (GitHub Wiki)
+- [x] There is up-to-date documentation: 
+  - [x] a project description.
+  - [x] how to install and run it.
+  - [x] how to run tests.
+- [x] keep a record of your learning process. (GitHub Wiki)
 
 ## Additional Criteria
 - [x] Merging any branch into `master` automatically deploys after passing automated tests.
